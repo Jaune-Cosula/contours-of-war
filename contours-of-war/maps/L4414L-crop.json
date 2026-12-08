@@ -1,0 +1,15 @@
+{
+  "source": "National Land Survey of Finland, topographic raster L4414L, supplied 2026-12-07",
+  "crs": "EPSG:3067",
+  "bounds": [
+    434000,
+    6731000,
+    438000,
+    6735000
+  ],
+  "pixelSize": 1,
+  "width": 4000,
+  "height": 4000,
+  "simulationTerrain": "Aligned 10 m terrain grid in real-terrain.json",
+  "license": "CC BY 4.0"
+}
